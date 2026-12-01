@@ -1,5 +1,7 @@
 # FLOCKLIGHT — Guide the Unseen
 
+NMED 3203 · Ödev 1 · Timur Metin
+
 **A short interactive game combining two premises from the NMED 3203 lab:**
 
 - **01 — Agency:** the player places temporary lights that change the direction of the swarm.
